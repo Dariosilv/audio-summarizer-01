@@ -1,0 +1,6 @@
+openai-whisper
+ollama
+torch
+torchaudio
+faster-whisper
+ollama
